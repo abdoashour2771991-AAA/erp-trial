@@ -1,9 +1,22 @@
-# Abdo Ashour ERP — trial downloads
+# تنزيلات برنامج الحسابات
 
-This repository holds **built installers only** (no source code, no keys).
+المكان اللي **العملاء بينزّلوا منه** برنامج الحسابات والمخازن. مفيش كود هنا — ملفات الإصدارات بس.
 
-- Download the latest trial installer from the **Releases** page on the right.
-- The trial runs for **14 days** without a licence. After that you need a licence key from the seller.
-- Customer data stays in your own Windows user folder and is never touched by updates or uninstall.
+## اللي جواه
 
-Publisher: Abdo Ashour
+كل إصدار (Release) فيه:
+
+- `ERP-Setup-v19.XX.exe` — المثبّت (بيحافظ على بيانات العميل لو البرنامج متثبت قبل كده).
+- - `ERP-Customer-Package-v19.XX.zip` — الباكدج الكامل: المثبّت + دليل التشغيل PDF + قالب استيراد الأصناف والعملاء + `START_HERE_AR.txt`.
+ 
+  - ## اللينك الثابت
+ 
+- ```
+https://github.com/abdoashour2771991-AAA/erp-trial/releases/latest/download/ERP-Setup-v19.32.exe
+```
+
+## تنبيه مهم
+
+**متغيّرش اسم المستودع.** كل لينكات التنزيل جوه ملف `START_HERE_AR.txt` والموقع والرسايل مربوطة بالاسم ده، وتغييره بيكسرها كلها.
+
+**مين بيستخدمه:** العملاء اللي اشتروا البرنامج.
