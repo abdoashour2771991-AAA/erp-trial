@@ -7,12 +7,12 @@
 كل إصدار (Release) فيه:
 
 - `ERP-Setup-v19.XX.exe` — المثبّت (بيحافظ على بيانات العميل لو البرنامج متثبت قبل كده).
-- - `ERP-Customer-Package-v19.XX.zip` — الباكدج الكامل: المثبّت + دليل التشغيل PDF + قالب استيراد الأصناف والعملاء + `START_HERE_AR.txt`.
- 
-  - ## اللينك الثابت
- 
-- ```
-https://github.com/abdoashour2771991-AAA/erp-trial/releases/latest/download/ERP-Setup-v19.32.exe
+- `ERP-Customer-Package-v19.XX.zip` — الباكدج الكامل: المثبّت + دليل التشغيل PDF + قالب استيراد الأصناف والعملاء + `START_HERE_AR.txt`.
+
+## اللينك الثابت
+
+```
+https://github.com/abdoashour2771991-AAA/erp-trial/releases/latest/download/ERP-Setup-v19.48.exe
 ```
 
 ## تنبيه مهم
